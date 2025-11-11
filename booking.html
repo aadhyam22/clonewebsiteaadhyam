@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apple Store - Book Product</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Apple Store</div>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="products.html">Products</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+                <li><a href="login.html">Login</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="booking-section">
+            <h1>Book Your Product</h1>
+            <div class="booking-container">
+                <form class="booking-form">
+                    <div class="form-group">
+                        <label for="product">Product Name:</label>
+                        <input type="text" id="product" name="product" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="name">Your Name:</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" name="email" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Phone Number:</label>
+                        <input type="tel" id="phone" name="phone" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="color">Choose Color:</label>
+                        <select id="color" name="color" required>
+                            <option value="">Select a color</option>
+                            <option value="black">Black</option>
+                            <option value="white">White</option>
+                            <option value="silver">Silver</option>
+                            <option value="gold">Gold</option>
+                            <option value="blue">Blue</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="storage">Storage:</label>
+                        <select id="storage" name="storage" required>
+                            <option value="">Select storage</option>
+                            <option value="64gb">64GB</option>
+                            <option value="128gb">128GB</option>
+                            <option value="256gb">256GB</option>
+                            <option value="512gb">512GB</option>
+                            <option value="1tb">1TB</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="quantity">Quantity:</label>
+                        <input type="number" id="quantity" name="quantity" min="1" value="1" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date">Pickup Date:</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="address">Delivery Address:</label>
+                        <textarea id="address" name="address" rows="4" required></textarea>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="notes">Additional Notes:</label>
+                        <textarea id="notes" name="notes" rows="3"></textarea>
+                    </div>
+
+                    <button type="submit" class="btn">Confirm Booking</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p> Copyright &copy; 2025 Apple Inc. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
